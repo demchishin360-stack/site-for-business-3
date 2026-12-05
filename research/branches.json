@@ -1,0 +1,99 @@
+{
+  "brand": "Finch",
+  "collectedAt": "2026-12-05",
+  "note": "Данные объединены из карточки сети на Яндекс.Картах и официального сайта finch.moscow. На сайте указано 6 адресов, в сети на Картах — 5. Серпуховская не привязана к сети на Картах.",
+  "branches": [
+    {
+      "id": "khamovniki",
+      "name": "Finch Хамовники",
+      "role": "Флагман / основная точка",
+      "address": "Москва, ул. Тимура Фрунзе, 36/5",
+      "postalCode": "119021",
+      "phone": "+7 (915) 317-73-74",
+      "phoneRaw": "+79153177374",
+      "hours": {
+        "monFri": "08:00–22:00",
+        "satSun": "09:00–22:00"
+      },
+      "rating": { "value": 5.0, "ratingsCount": 1818, "reviewsCount": 804 },
+      "award": "Хорошее место 2026",
+      "features": ["Летняя веранда", "Открытая кухня", "Можно с собакой", "Wi-Fi", "Бранчи", "Можно с ноутбуком", "Меню на английском"],
+      "telegram": "https://t.me/finchcoffee2",
+      "yandexUrl": "https://yandex.ru/maps/org/finch/81031185697/",
+      "coordinates": { "longitude": 37.58483, "latitude": 55.737319 }
+    },
+    {
+      "id": "serpukhovskaya",
+      "name": "Finch Серпуховская",
+      "address": "Москва, Большая Серпуховская, 5",
+      "phone": "+7 (925) 131-99-94",
+      "phoneRaw": "+79251319994",
+      "hours": {
+        "monFri": "08:00–22:00",
+        "satSun": "09:00–22:00"
+      },
+      "rating": null,
+      "telegram": "https://t.me/finch_serpuh",
+      "yandexUrl": null,
+      "note": "Указана на официальном сайте. В карточке сети на Яндекс.Картах отсутствует. Из сайта: к кафе лучше подъехать сзади, с улицы Зацепа — обычно много парковочных мест (380 ₽/час)."
+    },
+    {
+      "id": "gazetny",
+      "name": "Finch Газетный",
+      "address": "Москва, Газетный переулок, 5",
+      "phone": "+7 (980) 875-38-18",
+      "phoneRaw": "+79808753818",
+      "hours": {
+        "monFri": "08:00–21:00",
+        "satSun": "09:00–21:00"
+      },
+      "rating": { "value": 4.9, "ratingsCount": 416, "reviewsCount": null },
+      "award": "Хорошее место 2026",
+      "telegram": "https://t.me/Finch_Gazetny",
+      "yandexUrl": null,
+      "note": "Парковка: несколько мест в конце Газетного переулка (450 ₽/час), на Б. Никитской (800 ₽/час) и в Брюсовом переулке (800 ₽/час)."
+    },
+    {
+      "id": "trubnaya",
+      "name": "Finch Трубная",
+      "address": "Москва, Большой Сухаревский переулок, 1",
+      "phone": "+7 (969) 514-45-29",
+      "phoneRaw": "+79695144529",
+      "hours": {
+        "daily": "09:00–22:00"
+      },
+      "rating": { "value": 4.9, "ratingsCount": 104, "reviewsCount": null },
+      "telegram": "https://t.me/Finch_Trubnaya",
+      "yandexUrl": null,
+      "note": "Открыта 14 февраля 2026 года (м. Трубная)."
+    },
+    {
+      "id": "grebnoy",
+      "name": "Finch Гребной канал",
+      "address": "Москва, Крылатская ул., 2, стр. 31 (теннисный центр Skorik)",
+      "phone": "+7 (999) 816-98-91",
+      "phoneRaw": "+79998169891",
+      "hours": {
+        "daily": "08:00–22:00"
+      },
+      "rating": { "value": 4.7, "ratingsCount": 193, "reviewsCount": null },
+      "telegram": "https://t.me/finch_grebnoy",
+      "yandexUrl": null,
+      "note": "Самое большое, светлое и «спортивное» кафе с верандой и видом на воду. Открыто 17 июля 2026 года."
+    },
+    {
+      "id": "a-house",
+      "name": "Finch × A-HOUSE",
+      "address": "Москва, Большой Афанасьевский переулок, 14",
+      "phone": "+7 (967) 079-64-89",
+      "phoneRaw": "+79670796489",
+      "hours": {
+        "daily": "09:00–22:00"
+      },
+      "rating": { "value": 4.4, "ratingsCount": 17, "reviewsCount": null },
+      "telegram": null,
+      "yandexUrl": null,
+      "note": "Коллаборация с A-HOUSE. В некоторых акциях сети указывается как исключение."
+    }
+  ]
+}

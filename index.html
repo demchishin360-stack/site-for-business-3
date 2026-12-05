@@ -1,0 +1,1333 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Finch — завтраки весь день в Москве</title>
+  <meta name="description" content="Finch — городское кафе с завтраками весь день, спешелти-кофе, открытой кухней и летней верандой в Хамовниках. 5,0 на Яндекс.Картах. Шесть точек в Москве.">
+  <meta name="theme-color" content="#08080b">
+  <script>document.documentElement.classList.add("js");</script>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop stop-color='%23c4b5fd'/%3E%3Cstop offset='1' stop-color='%237c5cfc'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='18' fill='url(%23g)'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='36' font-weight='700' fill='%23100b1e' text-anchor='middle'%3EF%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&family=Inter:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <svg class="svg-sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="i-grid" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="6.5" height="6.5" rx="1.6"/><rect x="14" y="3.5" width="6.5" height="6.5" rx="1.6"/><rect x="3.5" y="14" width="6.5" height="6.5" rx="1.6"/><rect x="14" y="14" width="6.5" height="6.5" rx="1.6"/></symbol>
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5v-15Z"/><path d="M4 20.5A2.5 2.5 0 0 1 6.5 18H20v3H6.5A2.5 2.5 0 0 1 4 20.5Z"/><path d="M8 7.5h8M8 11h5"/></symbol>
+    <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M20 4c-8 0-14 3.5-14 9.5A6.5 6.5 0 0 0 12.5 20C18 20 20 12.5 20 4Z"/><path d="M4 21c1.5-5.5 5-9.5 11-12"/></symbol>
+    <symbol id="i-star" viewBox="0 0 24 24"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1-5.4-2.9-5.4 2.9 1-6.1L3.2 9.5l6.1-.9L12 3Z"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10.5c0 5.3-8 11-8 11s-8-5.7-8-11a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10.3" r="2.8"/></symbol>
+    <symbol id="i-bag" viewBox="0 0 24 24"><path d="M5 8h14l-1 12H6L5 8Z"/><path d="M9 9V6.5a3 3 0 0 1 6 0V9"/></symbol>
+    <symbol id="i-help" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.6 9.2a2.5 2.5 0 1 1 3.2 2.4c-.8.3-.8 1-.8 1.9"/><path d="M12 17.2h.01"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h16M14 6l6 6-6 6"/></symbol>
+    <symbol id="i-arrow-up" viewBox="0 0 24 24"><path d="M7 17 17 7M9 7h8v8"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M6.2 3.5h2.9l1.6 4.1-2 1.5a13.4 13.4 0 0 0 6.2 6.2l1.5-2 4.1 1.6v2.9a2 2 0 0 1-2.2 2A17.4 17.4 0 0 1 4.2 5.7a2 2 0 0 1 2-2.2Z"/></symbol>
+    <symbol id="i-send" viewBox="0 0 24 24"><path d="m21 3-8.2 18-2.6-7.2L3 11.2 21 3Z"/><path d="m10.2 13.8 4.6-4.6"/></symbol>
+    <symbol id="i-instagram" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.2 6.9h.01"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="16" rx="3"/><path d="M8 3v4M16 3v4M3.5 10h17"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7.5V12l3.2 2"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.4"/><path d="M2.8 20a6.2 6.2 0 0 1 12.4 0"/><path d="M16.2 5.1a3.4 3.4 0 0 1 0 6.6M18.2 14.4A6.2 6.2 0 0 1 21.5 20"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+    <symbol id="i-burger" viewBox="0 0 24 24"><path d="M4 8h16M4 16h16"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m4.5 12.5 5 5 10-11"/></symbol>
+    <symbol id="i-coffee" viewBox="0 0 24 24"><path d="M4 8h13v6.5a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5V8Z"/><path d="M17 9.5h1.5a2.8 2.8 0 0 1 0 5.6H17M6.5 3.5v1.8M10 3.5v1.8M13.5 3.5v1.8"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M18.7 5.3l-1.4 1.4M6.7 17.3l-1.4 1.4"/></symbol>
+    <symbol id="i-paw" viewBox="0 0 24 24"><ellipse cx="7" cy="9" rx="2.1" ry="2.7"/><ellipse cx="12" cy="7.2" rx="2.1" ry="2.7"/><ellipse cx="17" cy="9" rx="2.1" ry="2.7"/><path d="M12 11.5c3.2 0 5.5 2.2 5.5 4.6 0 2-1.7 3.2-3.6 2.7l-1.9-.5-1.9.5c-1.9.5-3.6-.7-3.6-2.7 0-2.4 2.3-4.6 5.5-4.6Z"/></symbol>
+    <symbol id="i-laptop" viewBox="0 0 24 24"><rect x="4.5" y="5" width="15" height="10.5" rx="2"/><path d="M2.5 19h19M9.5 19l.5-3.5h4l.5 3.5"/></symbol>
+    <symbol id="i-flame" viewBox="0 0 24 24"><path d="M13 2.5c.4 3.1-1.2 4.4-2.5 5.8C9.2 9.7 8 11 8 13.5a5 5 0 0 0 10 0c0-3-1.6-5.1-3-7.2-.7 1.2-1.4 1.7-2-3.8Z"/><path d="M6 13.5a6 6 0 0 0 3 5.2"/></symbol>
+    <symbol id="i-wifi" viewBox="0 0 24 24"><path d="M3 9a14 14 0 0 1 18 0M6 12.5a9.5 9.5 0 0 1 12 0M9 16a5 5 0 0 1 6 0"/><path d="M12 19.5h.01"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m4 7 8 6 8-6"/></symbol>
+    <symbol id="i-quote" viewBox="0 0 24 24"><path d="M9.5 6C6.5 7.4 5 9.7 5 12.8V18h5.5v-5.5H8c0-2 .7-3.3 2.4-4.2L9.5 6ZM19 6c-3 1.4-4.5 3.7-4.5 6.8V18H20v-5.5h-2.5c0-2 .7-3.3 2.4-4.2L19 6Z"/></symbol>
+    <symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 3c.6 4.6 3.4 7.4 8 8-4.6.6-7.4 3.4-8 8-.6-4.6-3.4-7.4-8-8 4.6-.6 7.4-3.4 8-8Z"/></symbol>
+    <symbol id="i-card" viewBox="0 0 24 24"><rect x="3" y="5.5" width="18" height="13" rx="3"/><path d="M3 10h18M6.5 14.5h4"/></symbol>
+    <symbol id="i-gift" viewBox="0 0 24 24"><rect x="3.5" y="8.5" width="17" height="12" rx="2.5"/><path d="M2.5 8.5h19M12 8.5V21M12 8.5C10 8.5 6.8 8 6.8 5.6A2.6 2.6 0 0 1 12 5a2.6 2.6 0 0 1 5.2.6c0 2.4-3.2 2.9-5.2 2.9Z"/></symbol>
+    <symbol id="i-map" viewBox="0 0 24 24"><path d="m3 6 6-2.5 6 2.5 6-2.5v14.5l-6 2.5-6-2.5L3 20.5V6Z"/><path d="M9 3.5v14.5M15 6v14.5"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+  </svg>
+
+  <a class="skip-link" href="#home">Перейти к содержимому</a>
+
+  <div class="scrim" id="scrim" aria-hidden="true"></div>
+
+  <aside class="sidebar" id="sidebar" aria-label="Навигация по сайту">
+    <div class="sidebar__top">
+      <a class="brand" href="#home" aria-label="Finch — на главную">
+        <span class="brand__mark">F</span>
+        <span class="brand__text">
+          <strong>Finch</strong>
+          <small>nearest food &amp; coffee</small>
+        </span>
+      </a>
+      <button class="icon-btn sidebar__close" id="navClose" type="button" aria-label="Закрыть меню">
+        <svg class="i"><use href="#i-close"/></svg>
+      </button>
+    </div>
+
+    <div class="sidebar__scroll">
+      <nav class="side-nav" aria-label="Разделы лендинга">
+        <p class="side-nav__label">Кафе</p>
+        <a class="side-link is-active" href="#home">
+          <svg class="i"><use href="#i-grid"/></svg>
+          <span>Обзор</span>
+        </a>
+        <a class="side-link" href="#menu">
+          <svg class="i"><use href="#i-book"/></svg>
+          <span>Меню</span>
+          <span class="side-link__count">11</span>
+        </a>
+        <a class="side-link" href="#vibe">
+          <svg class="i"><use href="#i-sun"/></svg>
+          <span>Атмосфера</span>
+        </a>
+        <a class="side-link" href="#why">
+          <svg class="i"><use href="#i-spark"/></svg>
+          <span>Почему Finch</span>
+        </a>
+
+        <p class="side-nav__label">Гости</p>
+        <a class="side-link" href="#reviews">
+          <svg class="i"><use href="#i-star"/></svg>
+          <span>Отзывы</span>
+        </a>
+        <a class="side-link" href="#locations">
+          <svg class="i"><use href="#i-pin"/></svg>
+          <span>Локации</span>
+          <span class="side-link__count">6</span>
+        </a>
+        <a class="side-link" href="#services">
+          <svg class="i"><use href="#i-bag"/></svg>
+          <span>Доставка и сервисы</span>
+        </a>
+        <a class="side-link" href="#faq">
+          <svg class="i"><use href="#i-help"/></svg>
+          <span>Вопросы</span>
+        </a>
+      </nav>
+    </div>
+
+    <div class="sidebar__foot">
+      <div class="rating-mini">
+        <div class="rating-mini__head">
+          <span class="rating-mini__score">5,0</span>
+          <span class="rating-mini__stars" aria-label="5 из 5">
+            <svg class="i i--fill"><use href="#i-star"/></svg>
+            <svg class="i i--fill"><use href="#i-star"/></svg>
+            <svg class="i i--fill"><use href="#i-star"/></svg>
+            <svg class="i i--fill"><use href="#i-star"/></svg>
+            <svg class="i i--fill"><use href="#i-star"/></svg>
+          </span>
+        </div>
+        <p>1 818 оценок · 804 отзыва</p>
+        <span class="rating-mini__award">
+          <svg class="i"><use href="#i-star"/></svg>
+          Хорошее место 2026
+        </span>
+      </div>
+
+      <button class="btn btn--primary btn--block" type="button" data-booking>
+        Забронировать стол
+        <svg class="i"><use href="#i-arrow-up"/></svg>
+      </button>
+
+      <div class="sidebar__socials">
+        <a class="icon-btn" href="https://t.me/finchcoffee2" target="_blank" rel="noopener" aria-label="Telegram">
+          <svg class="i"><use href="#i-send"/></svg>
+        </a>
+        <a class="icon-btn" href="https://www.instagram.com/finch.moscow/" target="_blank" rel="noopener" aria-label="Instagram">
+          <svg class="i"><use href="#i-instagram"/></svg>
+        </a>
+        <a class="icon-btn" href="https://wa.me/79153177374" target="_blank" rel="noopener" aria-label="WhatsApp">
+          <svg class="i"><use href="#i-phone"/></svg>
+        </a>
+        <a class="sidebar__mail" href="mailto:hello@finch.moscow">hello@finch.moscow</a>
+      </div>
+    </div>
+  </aside>
+
+  <header class="mobile-bar" id="mobileBar">
+    <a class="brand brand--mobile" href="#home" aria-label="Finch — на главную">
+      <span class="brand__mark">F</span>
+      <span class="brand__text"><strong>Finch</strong><small>nearest food &amp; coffee</small></span>
+    </a>
+    <div class="mobile-bar__right">
+      <span class="status-pill status-pill--compact" data-open-parent>
+        <span class="status-dot"></span>
+        <span data-open-short>Открыто</span>
+      </span>
+      <button class="icon-btn mobile-bar__book" type="button" data-booking aria-label="Забронировать стол">
+        <svg class="i"><use href="#i-calendar"/></svg>
+      </button>
+      <button class="icon-btn" id="burger" type="button" aria-label="Открыть меню" aria-controls="sidebar" aria-expanded="false">
+        <svg class="i"><use href="#i-burger"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main class="main" id="top">
+    <header class="topbar">
+      <div class="topbar__inner">
+        <div class="crumbs" aria-label="Хлебные крошки">
+          <span>Finch</span>
+          <svg class="i"><use href="#i-chevron"/></svg>
+          <strong>Хамовники</strong>
+        </div>
+        <div class="topbar__actions">
+          <span class="status-pill" data-open-parent>
+            <span class="status-dot"></span>
+            <span data-open-status>Открыто до 22:00</span>
+          </span>
+          <a class="icon-btn topbar__hide-sm" href="tel:+79153177374" aria-label="Позвонить в Finch Хамовники">
+            <svg class="i"><use href="#i-phone"/></svg>
+          </a>
+          <a class="icon-btn topbar__hide-sm" href="https://t.me/finchcoffee2" target="_blank" rel="noopener" aria-label="Написать в Telegram">
+            <svg class="i"><use href="#i-send"/></svg>
+          </a>
+          <button class="btn btn--primary btn--sm" type="button" data-booking>
+            Забронировать
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <div class="page">
+
+      <!-- HERO -->
+      <section class="hero section" id="home">
+        <div class="hero__grid">
+          <div class="hero__copy reveal">
+            <p class="eyebrow"><span class="pulse"></span> Finch · Хамовники · с 2020</p>
+            <h1>Завтраки<br><em>весь день.</em></h1>
+            <p class="hero__lead">Красивая еда, кофе всех видов и стран, открытая кухня и веранда в зелёном дворике. Приходите завтракать — в любое время.</p>
+            <div class="hero__actions">
+              <button class="btn btn--primary" type="button" data-booking>
+                Забронировать стол
+                <svg class="i"><use href="#i-arrow-up"/></svg>
+              </button>
+              <a class="btn btn--ghost" href="#menu">Смотреть меню</a>
+            </div>
+            <div class="hero__trust">
+              <div class="avatar-stack" aria-hidden="true">
+                <img src="assets/img/veranda.jpg" alt="" width="64" height="64" loading="eager">
+                <img src="assets/img/food-spread.jpg" alt="" width="64" height="64" loading="eager">
+                <img src="assets/img/drinks.jpg" alt="" width="64" height="64" loading="eager">
+              </div>
+              <p><strong>5,0</strong> · 1 818 оценок<br><span>на Яндекс.Картах</span></p>
+              <span class="badge badge--gold">
+                <svg class="i"><use href="#i-star"/></svg>
+                Хорошее место 2026
+              </span>
+            </div>
+          </div>
+
+          <div class="hero__media reveal" style="--mx:70%;--my:20%">
+            <img src="assets/img/veranda.jpg" alt="Летняя веранда Finch в Хамовниках" width="1680" height="945" fetchpriority="high">
+            <div class="hero__media-top">
+              <span class="glass-pill">
+                <svg class="i"><use href="#i-pin"/></svg>
+                Тимура Фрунзе, 36/5
+              </span>
+              <span class="glass-pill glass-pill--live" data-open-parent>
+                <span class="status-dot"></span>
+                <span data-open-short>Открыто</span>
+              </span>
+            </div>
+            <div class="float-stat">
+              <span class="micro">Американо за год</span>
+              <strong>10 000 <small>л</small></strong>
+              <svg class="float-stat__chart" viewBox="0 0 120 34" aria-hidden="true">
+                <path d="M2 28c10 0 12-9 22-9s10 6 19 6 12-15 22-15 9 8 17 8 10-10 18-10 11 5 18 5" fill="none" stroke="url(#sparkGrad)" stroke-width="2" stroke-linecap="round"/>
+                <defs>
+                  <linearGradient id="sparkGrad" x1="0" y1="0" x2="1" y2="0">
+                    <stop stop-color="#7c5cfc"/>
+                    <stop offset="1" stop-color="#f0a6c8"/>
+                  </linearGradient>
+                </defs>
+              </svg>
+            </div>
+            <div class="hero__media-bottom">
+              <div class="glass-card">
+                <span class="micro">Каждый день</span>
+                <strong>Завтраки до 22:00</strong>
+                <span>Веранда · открытая кухня · кофе</span>
+              </div>
+              <a class="round-btn" href="#menu" aria-label="Перейти к меню">
+                <svg class="i"><use href="#i-arrow"/></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="kpi-grid reveal">
+          <article class="kpi">
+            <div class="kpi__top">
+              <span class="micro">Рейтинг Яндекс</span>
+              <span class="chip chip--green">топ</span>
+            </div>
+            <div class="kpi__main">
+              <strong>5,0</strong>
+              <span class="kpi__stars" aria-hidden="true">
+                <svg class="i i--fill"><use href="#i-star"/></svg>
+                <svg class="i i--fill"><use href="#i-star"/></svg>
+                <svg class="i i--fill"><use href="#i-star"/></svg>
+                <svg class="i i--fill"><use href="#i-star"/></svg>
+                <svg class="i i--fill"><use href="#i-star"/></svg>
+              </span>
+            </div>
+            <p class="kpi__foot">1 818 оценок · 804 отзыва</p>
+          </article>
+
+          <article class="kpi">
+            <div class="kpi__top">
+              <span class="micro">Завтраки</span>
+              <svg class="i kpi__icon"><use href="#i-clock"/></svg>
+            </div>
+            <div class="kpi__main">
+              <strong>08–22</strong>
+            </div>
+            <p class="kpi__foot">каждый день, до позднего вечера</p>
+          </article>
+
+          <article class="kpi">
+            <div class="kpi__top">
+              <span class="micro">Точки в Москве</span>
+              <svg class="i kpi__icon"><use href="#i-pin"/></svg>
+            </div>
+            <div class="kpi__main">
+              <strong>6</strong>
+              <span class="kpi__dots" aria-hidden="true">
+                <i></i><i></i><i></i><i></i><i></i><i></i>
+              </span>
+            </div>
+            <p class="kpi__foot">Хамовники, Трубная, Газетный…</p>
+          </article>
+
+          <article class="kpi">
+            <div class="kpi__top">
+              <span class="micro">Американо за год</span>
+              <svg class="i kpi__icon"><use href="#i-coffee"/></svg>
+            </div>
+            <div class="kpi__main">
+              <strong>10 000 <small>л</small></strong>
+            </div>
+            <p class="kpi__foot">и это только американо</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- MENU -->
+      <section class="section" id="menu">
+        <header class="section-head reveal">
+          <div>
+            <p class="section-index">01 / Меню</p>
+            <h2>Сначала — <em>поесть.</em></h2>
+          </div>
+          <p class="section-head__sub">Хиты из меню Хамовников. Цены — как в Яндекс.Еде; на месте могут немного отличаться.</p>
+        </header>
+
+        <div class="toolbar reveal">
+          <div class="segmented" role="tablist" aria-label="Категории меню">
+            <button class="is-active" type="button" role="tab" aria-selected="true" data-filter="all">Всё</button>
+            <button type="button" role="tab" aria-selected="false" data-filter="breakfast">Завтраки</button>
+            <button type="button" role="tab" aria-selected="false" data-filter="pancakes">Панкейки</button>
+            <button type="button" role="tab" aria-selected="false" data-filter="salads">Салаты</button>
+            <button type="button" role="tab" aria-selected="false" data-filter="hot">Горячее</button>
+            <button type="button" role="tab" aria-selected="false" data-filter="drinks">Напитки</button>
+          </div>
+          <a class="text-link" href="https://disk.360.yandex.ru/i/_LP2zY3vQc4_6g" target="_blank" rel="noopener">
+            Полное меню
+            <svg class="i"><use href="#i-arrow-up"/></svg>
+          </a>
+        </div>
+
+        <div class="menu-grid">
+          <article class="dish dish--feature reveal" data-category="breakfast">
+            <div class="dish__media">
+              <img src="assets/img/food-spread.jpg" alt="Завтраки на столе в Finch" width="1280" height="1047" loading="lazy" decoding="async">
+              <span class="badge badge--orange">хит</span>
+            </div>
+            <div class="dish__body">
+              <span class="micro">Завтраки · 330 г</span>
+              <h3>Большой Finch-завтрак с лососем</h3>
+              <p>Хрустящий драник, малосольный лосось, бутерброд с маслом и икрой на Бородинском, два паровых яйца и зелёный салат.</p>
+              <div class="dish__tags">
+                <span class="tag tag--orange">выбор гостей</span>
+                <span class="tag">весь день</span>
+              </div>
+              <div class="dish__foot">
+                <span class="price">1 290 ₽</span>
+                <a class="round-btn round-btn--sm" href="https://eda.yandex.ru/restaurant/finch_coffee_xlhnb" target="_blank" rel="noopener" aria-label="Заказать Большой Finch-завтрак в Яндекс.Еде">
+                  <svg class="i"><use href="#i-arrow-up"/></svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="dish reveal" data-category="breakfast">
+            <div class="dish__top">
+              <span class="micro">Завтраки</span>
+              <span class="price">880 ₽</span>
+            </div>
+            <h3>Авокадо-тост</h3>
+            <p>Авокадо, яйцо пашот, вяленые томаты и зелень на хрустящем хлебе.</p>
+            <div class="dish__tags">
+              <span class="tag tag--green">фаворит</span>
+              <span class="tag">260 г</span>
+            </div>
+            <div class="dish__foot">
+              <span>Хамовники · весь день</span>
+              <a class="text-link text-link--icon" href="https://eda.yandex.ru/restaurant/finch_coffee_xlhnb" target="_blank" rel="noopener" aria-label="Заказать авокадо-тост в Яндекс.Еде">
+                <svg class="i"><use href="#i-arrow-up"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <article class="dish reveal" data-category="breakfast">
+            <div class="dish__top">
+              <span class="micro">Завтраки</span>
+              <span class="price">980 ₽</span>
+            </div>
+            <h3>Стейк с омлетом</h3>
+            <p>Пушистый влажный омлет, сочный стейк средней прожарки, мясной соус с зернистой горчицей и сметана.</p>
+            <div class="dish__tags">
+              <span class="tag tag--orange">много белка</span>
+              <span class="tag">280 г</span>
+            </div>
+            <div class="dish__foot">
+              <span>Из вечернего меню</span>
+              <a class="text-link text-link--icon" href="https://eda.yandex.ru/restaurant/finch_coffee_xlhnb" target="_blank" rel="noopener" aria-label="Заказать стейк с омлетом в Яндекс.Еде">
+                <svg class="i"><use href="#i-arrow-up"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <article class="dish reveal" data-category="breakfast">
+            <div class="dish__top">
+              <span class="micro">Завтраки</span>
+              <span class="price">780 ₽</span>
+            </div>
+            <h3>Шакшука</h3>
+            <p>Томаты, яйца, специи и хлеб. Та самая шакшука, за которой приезжают издалека.</p>
+            <div class="dish__tags">
+              <span class="tag tag--red">остро</span>
+              <span class="tag">475 г</span>
+            </div>
+            <div class="dish__foot">
+              <span>Хамовники · весь день</span>
+              <a class="text-link text-link--icon" href="https://eda.yandex.ru/restaurant/finch_coffee_xlhnb" target="_blank" rel="noopener" aria-label="Заказать шакшуку в Яндекс.Еде">
+                <svg class="i"><use href="#i-arrow-up"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <article class="dish reveal" data-category="breakfast">
+            <div class="dish__top">
+              <span class="micro">Завтраки</span>
+              <span class="price">850 ₽</span>
+            </div>
+            <h3>Круассан с лососем</h3>
+            <p>Хрустящий круассан, лосось слабой соли, прохладный творожный крем и сочные огурцы.</p>
+            <div class="dish__tags">
+              <span class="tag">130 г</span>
+              <span class="tag tag--green">быстро</span>
+            </div>
+            <div class="dish__foot">
+              <span>К кофе — идеально</span>
+              <a class="text-link text-link--icon" href="https://eda.yandex.ru/restaurant/finch_coffee_xlhnb" target="_blank" rel="noopener" aria-label="Заказать круассан с лососем в Яндекс.Еде">
+                <svg class="i"><use href="#i-arrow-up"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <article class="dish reveal" data-category="pancakes">
+            <div class="dish__top">
+              <span class="micro">Панкейки</span>
+              <span class="price">680 ₽</span>
+            </div>
+            <h3>Панкейки с вишней и шоколадом</h3>
+            <p>Горячие панкейки, сливочное масло и чёрная соль, холодный пломбир, сироп топинамбура и морошка.</p>
+            <div class="dish__tags">
+              <span class="tag tag--violet">десерт</span>
+              <span class="tag">300 г</span>
+            </div>
+            <div class="dish__foot">
+              <span>Хамовники · весь день</span>
+              <a class="text-link text-link--icon" href="https://eda.yandex.ru/restaurant/finch_coffee_xlhnb" target="_blank" rel="noopener" aria-label="Заказать панкейки в Яндекс.Еде">
+                <svg class="i"><use href="#i-arrow-up"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <article class="dish reveal" data-category="pancakes">
+            <div class="dish__top">
+              <span class="micro">Панкейки</span>
+              <span class="price">730 ₽</span>
+            </div>
+            <h3>Панкейки с морошкой</h3>
+            <p>Тёплые панкейки, сливочный пломбир и северная морошка. Сладкий финал завтрака, который не хочется заканчивать.</p>
+            <div class="dish__tags">
+              <span class="tag tag--violet">сезон</span>
+              <span class="tag">301 г</span>
+            </div>
+            <div class="dish__foot">
+              <span>Хамовники · весь день</span>
+              <a class="text-link text-link--icon" href="https://eda.yandex.ru/restaurant/finch_coffee_xlhnb" target="_blank" rel="noopener" aria-label="Заказать панкейки с морошкой в Яндекс.Еде">
+                <svg class="i"><use href="#i-arrow-up"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <article class="dish reveal" data-category="salads">
+            <div class="dish__top">
+              <span class="micro">Салаты</span>
+              <span class="price">890 ₽</span>
+            </div>
+            <h3>Салат с лососем</h3>
+            <p>Кейл, рукола, укроп, лосось слабой соли, соус с манго, огурцы, красный лук и фурикаке.</p>
+            <div class="dish__tags">
+              <span class="tag tag--green">свежо</span>
+              <span class="tag">220 г</span>
+            </div>
+            <div class="dish__foot">
+              <span>Хамовники · весь день</span>
+              <a class="text-link text-link--icon" href="https://eda.yandex.ru/restaurant/finch_coffee_xlhnb" target="_blank" rel="noopener" aria-label="Заказать салат с лососем в Яндекс.Еде">
+                <svg class="i"><use href="#i-arrow-up"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <article class="dish reveal" data-category="hot">
+            <div class="dish__top">
+              <span class="micro">Горячее</span>
+              <span class="price">820 ₽</span>
+            </div>
+            <h3>Паста с цыплёнком</h3>
+            <p>Сливочная орекьетте с куриной грудкой, пармезаном и свежим трюфелем.</p>
+            <div class="dish__tags">
+              <span class="tag tag--orange">сливочно</span>
+              <span class="tag">313 г</span>
+            </div>
+            <div class="dish__foot">
+              <span>Из вечернего меню</span>
+              <a class="text-link text-link--icon" href="https://eda.yandex.ru/restaurant/finch_coffee_xlhnb" target="_blank" rel="noopener" aria-label="Заказать пасту с цыплёнком в Яндекс.Еде">
+                <svg class="i"><use href="#i-arrow-up"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <article class="dish reveal" data-category="drinks">
+            <div class="dish__top">
+              <span class="micro">Напитки</span>
+              <span class="price">380 ₽</span>
+            </div>
+            <h3>Матча-латте</h3>
+            <p>Матча, молоко и лёд. Есть версия 0,4 — на 40 ₽ больше. И да, матча — тоже кофе?</p>
+            <div class="dish__tags">
+              <span class="tag tag--green">зелёная</span>
+              <span class="tag">300 мл</span>
+            </div>
+            <div class="dish__foot">
+              <span>Горячая или холодная</span>
+              <a class="text-link text-link--icon" href="https://eda.yandex.ru/restaurant/finch_coffee_xlhnb" target="_blank" rel="noopener" aria-label="Заказать матча-латте в Яндекс.Еде">
+                <svg class="i"><use href="#i-arrow-up"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <article class="dish reveal" data-category="drinks">
+            <div class="dish__top">
+              <span class="micro">Напитки</span>
+              <span class="price">350 ₽</span>
+            </div>
+            <h3>Флэт-уайт</h3>
+            <p>Двойной эспрессо и тонкая молочная пенка. Маленький, крепкий и очень правильный.</p>
+            <div class="dish__tags">
+              <span class="tag tag--violet">кофе</span>
+              <span class="tag">200 мл</span>
+            </div>
+            <div class="dish__foot">
+              <span>К завтраку — идеально</span>
+              <a class="text-link text-link--icon" href="https://eda.yandex.ru/restaurant/finch_coffee_xlhnb" target="_blank" rel="noopener" aria-label="Заказать флэт-уайт в Яндекс.Еде">
+                <svg class="i"><use href="#i-arrow-up"/></svg>
+              </a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- ATMOSPHERE -->
+      <section class="section" id="vibe">
+        <header class="section-head reveal">
+          <div>
+            <p class="section-index">02 / Атмосфера</p>
+            <h2>Место, куда хочется <em>вернуться.</em></h2>
+          </div>
+          <p class="section-head__sub">Приглушённый свет, сухоцветы, открытая кухня и веранда в зелёном дворике. 95% гостей хвалят атмосферу — и мы этим немного гордимся.</p>
+        </header>
+
+        <div class="gallery reveal">
+          <figure class="gallery__item gallery__item--lg">
+            <img src="assets/img/interior-main.jpg" alt="Интерьер Finch: большой общий стол и открытая кухня" width="1680" height="945" loading="lazy" decoding="async">
+            <figcaption>
+              <span class="micro">01 · Зал</span>
+              <strong>Открытая кухня и большой стол</strong>
+            </figcaption>
+          </figure>
+          <figure class="gallery__item">
+            <img src="assets/img/veranda.jpg" alt="Летняя веранда Finch с белыми скатертями" width="1680" height="945" loading="lazy" decoding="async">
+            <figcaption>
+              <span class="micro">02 · Веранда</span>
+              <strong>Закаты и пледы</strong>
+            </figcaption>
+          </figure>
+          <figure class="gallery__item">
+            <img src="assets/img/drinks.jpg" alt="Холодные напитки: матча и кофе" width="1050" height="1280" loading="lazy" decoding="async">
+            <figcaption>
+              <span class="micro">03 · Напитки</span>
+              <strong>Матча и колд-брю</strong>
+            </figcaption>
+          </figure>
+          <figure class="gallery__item">
+            <img src="assets/img/hall.jpg" alt="Светлый зал Finch с деревянными стульями" width="1280" height="1030" loading="lazy" decoding="async">
+            <figcaption>
+              <span class="micro">04 · Хамовники</span>
+              <strong>Тёплый свет</strong>
+            </figcaption>
+          </figure>
+          <figure class="gallery__item">
+            <img src="assets/img/dog-friendly.jpg" alt="Картина с собакой на стене в Finch" width="1680" height="945" loading="lazy" decoding="async">
+            <figcaption>
+              <span class="micro">05 · Dog-friendly</span>
+              <strong>С собаками — можно</strong>
+            </figcaption>
+          </figure>
+          <figure class="gallery__item">
+            <img src="assets/img/bar.jpg" alt="Барная стойка Finch с посудой" width="1280" height="977" loading="lazy" decoding="async">
+            <figcaption>
+              <span class="micro">06 · Бар</span>
+              <strong>Вино и коктейли</strong>
+            </figcaption>
+          </figure>
+          <figure class="gallery__item">
+            <img src="assets/img/terrace-plate.jpg" alt="Завтрак на веранде Finch" width="720" height="1280" loading="lazy" decoding="async">
+            <figcaption>
+              <span class="micro">07 · Завтрак</span>
+              <strong>На веранде</strong>
+            </figcaption>
+          </figure>
+          <figure class="gallery__item">
+            <img src="assets/img/open-kitchen.jpg" alt="Открытая кухня Finch: повар за работой" width="1280" height="960" loading="lazy" decoding="async">
+            <figcaption>
+              <span class="micro">08 · Кухня</span>
+              <strong>Готовим на виду</strong>
+            </figcaption>
+          </figure>
+          <figure class="gallery__item">
+            <img src="assets/img/sign.jpg" alt="Вывеска Finch с жёлтой мимозой" width="854" height="1280" loading="lazy" decoding="async">
+            <figcaption>
+              <span class="micro">09 · Вывеска</span>
+              <strong>Мимоза у входа</strong>
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <!-- WHY -->
+      <section class="section" id="why">
+        <header class="section-head reveal">
+          <div>
+            <p class="section-index">03 / Почему Finch</p>
+            <h2>Не просто <em>завтраки.</em></h2>
+          </div>
+          <p class="section-head__sub">Всё, за что нас любят: еда, кофе, люди и немного московских закатов. Без пафоса и дресс-кода.</p>
+        </header>
+
+        <div class="why-grid">
+          <div class="panel feature-list reveal">
+            <div class="feature-row">
+              <span class="feature-icon feature-icon--orange"><svg class="i"><use href="#i-sun"/></svg></span>
+              <div class="feature-row__text">
+                <strong>Завтраки весь день</strong>
+                <span>С 08:00 до 22:00, без «ой, уже поздно»</span>
+              </div>
+              <span class="chip">каждый день</span>
+            </div>
+            <div class="feature-row">
+              <span class="feature-icon feature-icon--violet"><svg class="i"><use href="#i-coffee"/></svg></span>
+              <div class="feature-row__text">
+                <strong>Кофе как культ</strong>
+                <span>Американо, фильтр, флэт-уайт, рафы и матча</span>
+              </div>
+              <span class="chip">10 000 л в год</span>
+            </div>
+            <div class="feature-row">
+              <span class="feature-icon feature-icon--green"><svg class="i"><use href="#i-flame"/></svg></span>
+              <div class="feature-row__text">
+                <strong>Открытая кухня</strong>
+                <span>Видно, как всё это так здорово получается</span>
+              </div>
+              <span class="chip">Хамовники</span>
+            </div>
+            <div class="feature-row">
+              <span class="feature-icon feature-icon--gold"><svg class="i"><use href="#i-pin"/></svg></span>
+              <div class="feature-row__text">
+                <strong>Летняя веранда</strong>
+                <span>Зелёный дворик, белые скатерти и закаты</span>
+              </div>
+              <span class="chip">лето</span>
+            </div>
+            <div class="feature-row">
+              <span class="feature-icon feature-icon--pink"><svg class="i"><use href="#i-paw"/></svg></span>
+              <div class="feature-row__text">
+                <strong>Dog-friendly</strong>
+                <span>С домашними — абсолютно точно да</span>
+              </div>
+              <span class="chip">можно</span>
+            </div>
+            <div class="feature-row">
+              <span class="feature-icon feature-icon--blue"><svg class="i"><use href="#i-laptop"/></svg></span>
+              <div class="feature-row__text">
+                <strong>Можно с ноутбуком</strong>
+                <span>Wi-Fi, розетки и никто не торопит</span>
+              </div>
+              <span class="chip">будни</span>
+            </div>
+          </div>
+
+          <div class="why-side">
+            <div class="panel stat-panel reveal">
+              <div class="stat-panel__ring">
+                <span class="ring" style="--p:95"><span>95<small>%</small></span></span>
+              </div>
+              <div class="stat-panel__content">
+                <span class="micro">По отзывам гостей</span>
+                <h3>95% хвалят атмосферу</h3>
+                <p>А 98% — интерьер. Кажется, сухоцветы работают.</p>
+                <div class="stat-panel__chips">
+                  <span class="chip chip--green">Интерьер 98%</span>
+                  <span class="chip">Подача 96%</span>
+                </div>
+              </div>
+            </div>
+
+            <figure class="why-photo reveal">
+              <img src="assets/img/dog-friendly.jpg" alt="Интерьер Finch с картиной собаки" width="1680" height="945" loading="lazy" decoding="async">
+              <figcaption>
+                <span class="badge badge--violet"><svg class="i"><use href="#i-paw"/></svg> dog-friendly</span>
+                <p>«С собаками — можно. Или хотя бы с воспитанными. Пожалуйста».</p>
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- REVIEWS -->
+      <section class="section" id="reviews">
+        <header class="section-head reveal">
+          <div>
+            <p class="section-index">04 / Отзывы</p>
+            <h2>5,0 — и это <em>не мы придумали.</em></h2>
+          </div>
+          <p class="section-head__sub">1 818 оценок и 804 отзыва на Яндекс.Картах. «Хорошее место 2026». Дальше — цитаты гостей.</p>
+        </header>
+
+        <div class="reviews-grid">
+          <aside class="panel rating-panel reveal">
+            <span class="micro">Яндекс.Карты · Хамовники</span>
+            <div class="rating-panel__score">
+              <strong>5,0</strong>
+              <div>
+                <span class="stars" aria-label="5 из 5">
+                  <svg class="i i--fill"><use href="#i-star"/></svg>
+                  <svg class="i i--fill"><use href="#i-star"/></svg>
+                  <svg class="i i--fill"><use href="#i-star"/></svg>
+                  <svg class="i i--fill"><use href="#i-star"/></svg>
+                  <svg class="i i--fill"><use href="#i-star"/></svg>
+                </span>
+                <p>1 818 оценок · 804 отзыва</p>
+              </div>
+            </div>
+
+            <div class="award-row">
+              <span class="award-row__icon"><svg class="i"><use href="#i-star"/></svg></span>
+              <div>
+                <strong>Хорошее место 2026</strong>
+                <span>Выбор пользователей Яндекс.Карт</span>
+              </div>
+            </div>
+
+            <ul class="rating-list">
+              <li>
+                <span>Интерьер</span>
+                <span class="rating-bar"><i style="width:98%"></i></span>
+                <b>98%</b>
+              </li>
+              <li>
+                <span>Атмосфера</span>
+                <span class="rating-bar"><i style="width:95%"></i></span>
+                <b>95%</b>
+              </li>
+              <li>
+                <span>Подача</span>
+                <span class="rating-bar"><i style="width:96%"></i></span>
+                <b>96%</b>
+              </li>
+              <li>
+                <span>Веранда</span>
+                <span class="rating-bar"><i style="width:89%"></i></span>
+                <b>89%</b>
+              </li>
+            </ul>
+
+            <a class="text-link" href="https://yandex.ru/maps/org/finch/81031185697/reviews/" target="_blank" rel="noopener">
+              Все отзывы на Яндекс.Картах
+              <svg class="i"><use href="#i-arrow-up"/></svg>
+            </a>
+          </aside>
+
+          <div class="review-cards">
+            <article class="panel review reveal">
+              <div class="review__head">
+                <span class="review__avatar" style="--a:#8b5cf6;--b:#5b8def">М</span>
+                <div>
+                  <strong>Мария</strong>
+                  <span>4 октября 2026</span>
+                </div>
+                <span class="stars stars--sm" aria-label="5 из 5">
+                  <svg class="i i--fill"><use href="#i-star"/></svg>
+                  <svg class="i i--fill"><use href="#i-star"/></svg>
+                  <svg class="i i--fill"><use href="#i-star"/></svg>
+                  <svg class="i i--fill"><use href="#i-star"/></svg>
+                  <svg class="i i--fill"><use href="#i-star"/></svg>
+                </span>
+              </div>
+              <p>«Обслуживание на отлично, ребята-официанты очень доброжелательные, хорошо знают меню. Подача — это отдельно, интересно и красиво, особенно панкейки».</p>
+              <span class="review__source">Яндекс.Карты</span>
+            </article>
+
+            <article class="panel review reveal">
+              <div class="review__head">
+                <span class="review__avatar" style="--a:#f97316;--b:#ec4899">С</span>
+                <div>
+                  <strong>Слада К.</strong>
+                  <span>4 июля 2026</span>
+                </div>
+                <span class="stars stars--sm" aria-label="5 из 5">
+                  <svg class="i i--fill"><use href="#i-star"/></svg>
+                  <svg class="i i--fill"><use href="#i-star"/></svg>
+                  <svg class="i i--fill"><use href="#i-star"/></svg>
+                  <svg class="i i--fill"><use href="#i-star"/></svg>
+                  <svg class="i i--fill"><use href="#i-star"/></svg>
+                </span>
+              </div>
+              <p>«Летом, на мой взгляд, лучшее место для завтраков на веранде в Москве. Уютно, тихо, вкусное и разнообразное меню. Рекомендую!»</p>
+              <span class="review__source">Яндекс.Карты</span>
+            </article>
+
+            <article class="panel review reveal">
+              <div class="review__head">
+                <span class="review__avatar" style="--a:#10b981;--b:#3b82f6">А</span>
+                <div>
+                  <strong>Анастасия М.</strong>
+                  <span>18 июля 2026</span>
+                </div>
+                <span class="stars stars--sm" aria-label="5 из 5">
+                  <svg class="i i--fill"><use href="#i-star"/></svg>
+                  <svg class="i i--fill"><use href="#i-star"/></svg>
+                  <svg class="i i--fill"><use href="#i-star"/></svg>
+                  <svg class="i i--fill"><use href="#i-star"/></svg>
+                  <svg class="i i--fill"><use href="#i-star"/></svg>
+                </span>
+              </div>
+              <p>«Кафе находится в уютном дворике, зелёный уголок, хотя и скрытый от глаз. Прикольная атмосфера, очень тихо и спокойно, но супер многолюдно».</p>
+              <span class="review__source">Яндекс.Карты</span>
+            </article>
+
+            <article class="panel review reveal">
+              <div class="review__head">
+                <span class="review__avatar" style="--a:#e11d48;--b:#f59e0b">И</span>
+                <div>
+                  <strong>Ирина К.</strong>
+                  <span>26 августа 2026</span>
+                </div>
+                <span class="stars stars--sm" aria-label="5 из 5">
+                  <svg class="i i--fill"><use href="#i-star"/></svg>
+                  <svg class="i i--fill"><use href="#i-star"/></svg>
+                  <svg class="i i--fill"><use href="#i-star"/></svg>
+                  <svg class="i i--fill"><use href="#i-star"/></svg>
+                  <svg class="i i--fill"><use href="#i-star"/></svg>
+                </span>
+              </div>
+              <p>«Самое главное — цена/качество — идеально! Отдельный респект за завтраки full-day. Атмосфера и персонал — всё на 5+!»</p>
+              <span class="review__source">Яндекс.Карты</span>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- LOCATIONS -->
+      <section class="section" id="locations">
+        <header class="section-head reveal">
+          <div>
+            <p class="section-index">05 / Локации</p>
+            <h2>Шесть Finch <em>в Москве.</em></h2>
+          </div>
+          <p class="section-head__sub">Флагман — в Хамовниках, но завтраки круглый день есть почти в каждом районе. Выбирайте ближайший.</p>
+        </header>
+
+        <div class="locations-grid">
+          <div class="panel map-panel reveal">
+            <div class="map-panel__head">
+              <span class="micro">Москва · схема</span>
+              <span class="chip chip--green"><span class="status-dot"></span> 6 точек</span>
+            </div>
+            <div class="map" role="img" aria-label="Схематичная карта Москвы с шестью точками Finch">
+              <svg class="map__lines" viewBox="0 0 600 620" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+                <defs>
+                  <pattern id="mapGrid" width="46" height="46" patternUnits="userSpaceOnUse">
+                    <path d="M46 0H0V46" fill="none" stroke="rgba(255,255,255,.035)" stroke-width="1"/>
+                  </pattern>
+                  <radialGradient id="mapGlow" cx="50%" cy="50%" r="50%">
+                    <stop offset="0" stop-color="rgba(124,92,252,.16)"/>
+                    <stop offset="1" stop-color="rgba(124,92,252,0)"/>
+                  </radialGradient>
+                </defs>
+                <rect width="600" height="620" fill="url(#mapGrid)"/>
+                <circle cx="310" cy="300" r="250" fill="url(#mapGlow)"/>
+                <path d="M-30 120C100 128 178 92 270 26S470 -18 650 20" fill="none" stroke="#1e1e28" stroke-width="12" stroke-linecap="round"/>
+                <path d="M-20 250C120 230 210 260 300 230S480 160 640 190" fill="none" stroke="#1a1a23" stroke-width="9" stroke-linecap="round"/>
+                <path d="M-10 402C90 380 170 410 260 400S450 350 620 390" fill="none" stroke="#1c1c26" stroke-width="11" stroke-linecap="round"/>
+                <path d="M-20 560C110 540 210 560 320 530S500 480 640 510" fill="none" stroke="#1a1a23" stroke-width="8" stroke-linecap="round"/>
+                <path d="M110 -20C140 100 120 210 160 320S180 500 150 650" fill="none" stroke="#1c1c26" stroke-width="10" stroke-linecap="round"/>
+                <path d="M300 -20C290 110 320 220 300 330S270 500 300 650" fill="none" stroke="#20202b" stroke-width="13" stroke-linecap="round"/>
+                <path d="M470 -20C440 120 470 240 450 350S430 520 470 650" fill="none" stroke="#1b1b25" stroke-width="9" stroke-linecap="round"/>
+                <path d="M-30 330C90 320 170 340 240 380S400 430 640 420" fill="none" stroke="#15151e" stroke-width="5" stroke-linecap="round"/>
+                <path d="M-10 60C80 90 180 150 250 240S390 400 610 470" fill="none" stroke="#15151e" stroke-width="4" stroke-linecap="round"/>
+                <path d="M210 650C220 540 260 470 320 400S430 250 440 100" fill="none" stroke="#15151e" stroke-width="4" stroke-linecap="round"/>
+                <circle cx="170" cy="450" r="44" fill="#122018" opacity=".8"/>
+                <circle cx="520" cy="250" r="34" fill="#122018" opacity=".65"/>
+                <ellipse cx="200" cy="200" rx="70" ry="28" fill="#101720" opacity=".7"/>
+                <text x="72" y="215" class="map__label">КРЫЛАТСКОЕ</text>
+                <text x="240" y="330" class="map__label">ЦЕНТР</text>
+                <text x="292" y="470" class="map__label">ХАМОВНИКИ</text>
+              </svg>
+              <span class="map-pin map-pin--main" style="--x:41%;--y:71%" title="Finch Хамовники"><i></i><em>Хамовники</em></span>
+              <span class="map-pin" style="--x:54%;--y:76%" title="Finch Серпуховская"><i></i><em>Серпуховская</em></span>
+              <span class="map-pin" style="--x:49%;--y:40%" title="Finch Газетный"><i></i><em>Газетный</em></span>
+              <span class="map-pin" style="--x:58%;--y:31%" title="Finch Трубная"><i></i><em>Трубная</em></span>
+              <span class="map-pin" style="--x:19%;--y:25%" title="Finch Гребной канал"><i></i><em>Гребной</em></span>
+              <span class="map-pin" style="--x:35%;--y:48%" title="Finch × A-HOUSE"><i></i><em>A-House</em></span>
+            </div>
+            <div class="map-card">
+              <div>
+                <span class="micro">Флагман · Хамовники</span>
+                <strong>ул. Тимура Фрунзе, 36/5</strong>
+                <span>08:00–22:00 · 710 м от Парка культуры</span>
+              </div>
+              <a class="round-btn" href="https://yandex.ru/maps/org/finch/81031185697/" target="_blank" rel="noopener" aria-label="Открыть флагман Finch на Яндекс.Картах">
+                <svg class="i"><use href="#i-arrow-up"/></svg>
+              </a>
+            </div>
+          </div>
+
+          <div class="panel branch-list reveal">
+            <div class="branch-list__head">
+              <span class="micro">Адреса и часы</span>
+              <a class="text-link text-link--sm" href="https://finch.moscow/" target="_blank" rel="noopener">Все точки</a>
+            </div>
+
+            <article class="branch branch--main">
+              <div class="branch__main">
+                <div class="branch__name">
+                  <strong>Finch Хамовники</strong>
+                  <span class="badge badge--violet">флагман</span>
+                </div>
+                <p>ул. Тимура Фрунзе, 36/5 · 08:00–22:00</p>
+              </div>
+              <div class="branch__meta">
+                <span class="branch__rating"><svg class="i i--fill"><use href="#i-star"/></svg> 5,0</span>
+                <a class="icon-btn icon-btn--sm" href="tel:+79153177374" aria-label="Позвонить в Finch Хамовники">
+                  <svg class="i"><use href="#i-phone"/></svg>
+                </a>
+              </div>
+            </article>
+
+            <article class="branch">
+              <div class="branch__main">
+                <div class="branch__name"><strong>Finch Серпуховская</strong></div>
+                <p>Большая Серпуховская, 5 · 08:00–22:00</p>
+              </div>
+              <div class="branch__meta">
+                <span class="branch__rating branch__rating--muted">—</span>
+                <a class="icon-btn icon-btn--sm" href="tel:+79251319994" aria-label="Позвонить в Finch Серпуховская">
+                  <svg class="i"><use href="#i-phone"/></svg>
+                </a>
+              </div>
+            </article>
+
+            <article class="branch">
+              <div class="branch__main">
+                <div class="branch__name"><strong>Finch Газетный</strong></div>
+                <p>Газетный переулок, 5 · 08:00–21:00</p>
+              </div>
+              <div class="branch__meta">
+                <span class="branch__rating"><svg class="i i--fill"><use href="#i-star"/></svg> 4,9</span>
+                <a class="icon-btn icon-btn--sm" href="tel:+79808753818" aria-label="Позвонить в Finch Газетный">
+                  <svg class="i"><use href="#i-phone"/></svg>
+                </a>
+              </div>
+            </article>
+
+            <article class="branch">
+              <div class="branch__main">
+                <div class="branch__name"><strong>Finch Трубная</strong></div>
+                <p>Большой Сухаревский пер., 1 · 09:00–22:00</p>
+              </div>
+              <div class="branch__meta">
+                <span class="branch__rating"><svg class="i i--fill"><use href="#i-star"/></svg> 4,9</span>
+                <a class="icon-btn icon-btn--sm" href="tel:+79695144529" aria-label="Позвонить в Finch Трубная">
+                  <svg class="i"><use href="#i-phone"/></svg>
+                </a>
+              </div>
+            </article>
+
+            <article class="branch">
+              <div class="branch__main">
+                <div class="branch__name"><strong>Finch Гребной канал</strong></div>
+                <p>Крылатская, 2с31 · 08:00–22:00 · вид на воду</p>
+              </div>
+              <div class="branch__meta">
+                <span class="branch__rating"><svg class="i i--fill"><use href="#i-star"/></svg> 4,7</span>
+                <a class="icon-btn icon-btn--sm" href="tel:+79998169891" aria-label="Позвонить в Finch Гребной канал">
+                  <svg class="i"><use href="#i-phone"/></svg>
+                </a>
+              </div>
+            </article>
+
+            <article class="branch">
+              <div class="branch__main">
+                <div class="branch__name"><strong>Finch × A-HOUSE</strong></div>
+                <p>Большой Афанасьевский пер., 14 · 09:00–22:00</p>
+              </div>
+              <div class="branch__meta">
+                <span class="branch__rating"><svg class="i i--fill"><use href="#i-star"/></svg> 4,4</span>
+                <a class="icon-btn icon-btn--sm" href="tel:+79670796489" aria-label="Позвонить в Finch × A-HOUSE">
+                  <svg class="i"><use href="#i-phone"/></svg>
+                </a>
+              </div>
+            </article>
+
+            <div class="branch-list__foot">
+              <span><svg class="i"><use href="#i-pin"/></svg> Парковка — городская, рядом с каждой точкой</span>
+              <button class="text-link" type="button" data-booking>Забронировать стол <svg class="i"><use href="#i-arrow"/></svg></button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SERVICES -->
+      <section class="section" id="services">
+        <header class="section-head reveal">
+          <div>
+            <p class="section-index">06 / Сервисы</p>
+            <h2>Больше, чем <em>кафе.</em></h2>
+          </div>
+          <p class="section-head__sub">Доставка, сертификаты, карта лояльности и мероприятия. Всё, чтобы Finch был рядом чуть дольше.</p>
+        </header>
+
+        <div class="services-grid">
+          <article class="panel service service--delivery reveal">
+            <div class="service__head">
+              <span class="feature-icon feature-icon--orange"><svg class="i"><use href="#i-bag"/></svg></span>
+              <span class="chip">Яндекс.Еда</span>
+            </div>
+            <h3>Дома тоже хочется</h3>
+            <p>Доставка работает, когда работают кафе — то есть почти всегда. Выберите ближайшую точку.</p>
+            <div class="delivery-links">
+              <a href="https://eda.yandex.ru/restaurant/finch_coffee_xlhnb" target="_blank" rel="noopener">Хамовники <svg class="i"><use href="#i-arrow-up"/></svg></a>
+              <a href="https://eda.yandex.ru/restaurant/finch_jalre" target="_blank" rel="noopener">Серпуховская <svg class="i"><use href="#i-arrow-up"/></svg></a>
+              <a href="https://eda.yandex.ru/r/finch_coffee_haify" target="_blank" rel="noopener">Газетный <svg class="i"><use href="#i-arrow-up"/></svg></a>
+              <a href="https://eda.yandex.ru/r/finch?placeSlug=finch_7xbgl" target="_blank" rel="noopener">Трубная <svg class="i"><use href="#i-arrow-up"/></svg></a>
+            </div>
+          </article>
+
+          <article class="panel service service--cert reveal">
+            <div class="service__head">
+              <span class="feature-icon feature-icon--light"><svg class="i"><use href="#i-gift"/></svg></span>
+              <span class="micro">Подарочный сертификат</span>
+            </div>
+            <div class="service__amount"><span>от</span> 2 000 <small>₽</small></div>
+            <h3>Подарить завтрак</h3>
+            <p>Электронный сертификат в любое кафе Finch. На любую сумму, действует 1 год.</p>
+            <a class="btn btn--light btn--sm" href="https://finch.moscow/#sertificat" target="_blank" rel="noopener">
+              Купить сертификат
+              <svg class="i"><use href="#i-arrow-up"/></svg>
+            </a>
+          </article>
+
+          <article class="panel service service--loyalty reveal">
+            <div class="service__head">
+              <span class="feature-icon feature-icon--green"><svg class="i"><use href="#i-card"/></svg></span>
+              <span class="chip chip--green">бонусы</span>
+            </div>
+            <h3>Карта Finch</h3>
+            <p>Накапливать бонусы, расплачиваться ими, снова накапливать — и так до бесконечности.</p>
+            <div class="loyalty-steps" aria-hidden="true">
+              <span>накопить</span><i></i><span>списать</span><i></i><span>повторить</span>
+            </div>
+            <a class="text-link" href="https://access.clientomer.ru/feedback/999300-1/" target="_blank" rel="noopener">
+              Зарегистрировать карту
+              <svg class="i"><use href="#i-arrow-up"/></svg>
+            </a>
+          </article>
+
+          <article class="panel service service--events reveal">
+            <div class="service__head">
+              <span class="feature-icon feature-icon--violet"><svg class="i"><use href="#i-users"/></svg></span>
+              <span class="chip">до 60 человек</span>
+            </div>
+            <h3>Закрыть Finch под себя</h3>
+            <p>Дни рождения, корпоративы, бизнес-завтраки и съёмки. За свадьбу не возьмёмся, но 60 человек примем и накормим.</p>
+            <div class="event-tags">
+              <span class="tag">дни рождения</span>
+              <span class="tag">корпоративы</span>
+              <span class="tag">съёмки</span>
+            </div>
+            <a class="btn btn--ghost btn--sm" href="mailto:hello@finch.moscow?subject=Мероприятие%20в%20Finch">
+              Обсудить мероприятие
+              <svg class="i"><use href="#i-mail"/></svg>
+            </a>
+          </article>
+        </div>
+      </section>
+
+      <!-- FAQ -->
+      <section class="section" id="faq">
+        <div class="faq-layout">
+          <div class="faq-intro reveal">
+            <p class="section-index">07 / Вопросы</p>
+            <h2>Спрашивайте. <em>Это не читерство.</em></h2>
+            <p>Собрали то, что гости спрашивают чаще всего. Если чего-то нет — напишите, мы правда отвечаем.</p>
+            <div class="faq-contact">
+              <a class="icon-btn" href="https://t.me/finchcoffee2" target="_blank" rel="noopener" aria-label="Telegram">
+                <svg class="i"><use href="#i-send"/></svg>
+              </a>
+              <a class="icon-btn" href="https://wa.me/79153177374" target="_blank" rel="noopener" aria-label="WhatsApp">
+                <svg class="i"><use href="#i-phone"/></svg>
+              </a>
+              <a class="text-link" href="mailto:hello@finch.moscow">hello@finch.moscow</a>
+            </div>
+          </div>
+
+          <div class="faq-list reveal">
+            <details class="faq-item" open>
+              <summary>
+                <span>До какого времени у вас завтраки?</span>
+                <span class="faq-item__icon"><svg class="i"><use href="#i-plus"/></svg></span>
+              </summary>
+              <div class="faq-item__body">Завтраки (как и всё остальное) готовим весь день, до позднего вечера. Так что «поздний завтрак» — это официально.</div>
+            </details>
+
+            <details class="faq-item">
+              <summary>
+                <span>К вам можно с животными?</span>
+                <span class="faq-item__icon"><svg class="i"><use href="#i-plus"/></svg></span>
+              </summary>
+              <div class="faq-item__body">Абсолютно точно да, но только с домашними. Или хотя бы с воспитанными. Пожалуйста.</div>
+            </details>
+
+            <details class="faq-item">
+              <summary>
+                <span>Можно ли забронировать стол на веранде?</span>
+                <span class="faq-item__icon"><svg class="i"><use href="#i-plus"/></svg></span>
+              </summary>
+              <div class="faq-item__body">Можно забронировать любой стол на любое количество людей, но только не на веранде: на улице может пойти сильный дождь, ветер, смерч или торнадо. На веранду сажаем только по факту.</div>
+            </details>
+
+            <details class="faq-item">
+              <summary>
+                <span>Есть ли у вас парковка?</span>
+                <span class="faq-item__icon"><svg class="i"><use href="#i-plus"/></svg></span>
+              </summary>
+              <div class="faq-item__body">Своей бесплатной нет. В Хамовниках можно встать на ул. Тимура Фрунзе (450 ₽/час), ул. Россолимо (380 ₽/час) или ул. Льва Толстого (450 ₽/час).</div>
+            </details>
+
+            <details class="faq-item">
+              <summary>
+                <span>А можно закрыть кафе под себя?</span>
+                <span class="faq-item__icon"><svg class="i"><use href="#i-plus"/></svg></span>
+              </summary>
+              <div class="faq-item__body">Можно! У нас снимают кино, отмечают дни рождения, проводят корпоративы и бизнес-завтраки. Напишите на <a href="mailto:hello@finch.moscow">hello@finch.moscow</a> или позвоните: +7 (915) 317-73-74.</div>
+            </details>
+
+            <details class="faq-item">
+              <summary>
+                <span>У вас есть бизнес-ланчи?</span>
+                <span class="faq-item__icon"><svg class="i"><use href="#i-plus"/></svg></span>
+              </summary>
+              <div class="faq-item__body">Нет, но есть много классной еды, которую мы постоянно допридумываем и перепридумываем. Ей можно обедать, ей можно ужинать, ей можно жить.</div>
+            </details>
+
+            <details class="faq-item">
+              <summary>
+                <span>Насколько мини-сырники — мини?</span>
+                <span class="faq-item__icon"><svg class="i"><use href="#i-plus"/></svg></span>
+              </summary>
+              <div class="faq-item__body">Вопросы по меню — это уже читерство. Приходите, спрашивайте, пробуйте — так интереснее!</div>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <!-- FOOTER -->
+      <footer class="footer">
+        <div class="footer-cta reveal">
+          <div class="footer-cta__copy">
+            <p class="eyebrow"><span class="pulse"></span> nearest food &amp; coffee</p>
+            <h2>Приходите.<br><em>Мы рядом.</em></h2>
+            <p>Завтраки весь день, кофе всех видов и стран. Хамовники, Тимура Фрунзе, 36/5.</p>
+          </div>
+          <div class="footer-cta__actions">
+            <button class="btn btn--primary" type="button" data-booking>
+              Забронировать стол
+              <svg class="i"><use href="#i-arrow-up"/></svg>
+            </button>
+            <a class="btn btn--ghost" href="https://t.me/finchcoffee2" target="_blank" rel="noopener">
+              Написать в Telegram
+              <svg class="i"><use href="#i-send"/></svg>
+            </a>
+            <a class="footer-cta__phone" href="tel:+79153177374">+7 (915) 317-73-74</a>
+          </div>
+        </div>
+
+        <div class="footer__grid">
+          <div class="footer__brand">
+            <a href="#home" aria-label="Finch — на главную">
+              <img src="assets/img/logo.svg" alt="Finch" width="215" height="125" loading="lazy">
+            </a>
+            <p>FRESH. FINE. FINCH.<br>Городское кафе с завтраками весь день и человеческим подходом.</p>
+            <div class="footer__socials">
+              <a class="icon-btn" href="https://t.me/finchcoffee2" target="_blank" rel="noopener" aria-label="Telegram">
+                <svg class="i"><use href="#i-send"/></svg>
+              </a>
+              <a class="icon-btn" href="https://www.instagram.com/finch.moscow/" target="_blank" rel="noopener" aria-label="Instagram">
+                <svg class="i"><use href="#i-instagram"/></svg>
+              </a>
+              <a class="icon-btn" href="https://wa.me/79153177374" target="_blank" rel="noopener" aria-label="WhatsApp">
+                <svg class="i"><use href="#i-phone"/></svg>
+              </a>
+            </div>
+          </div>
+
+          <nav class="footer__nav" aria-label="Разделы">
+            <p class="micro">Разделы</p>
+            <a href="#menu">Меню</a>
+            <a href="#vibe">Атмосфера</a>
+            <a href="#reviews">Отзывы</a>
+            <a href="#locations">Локации</a>
+            <a href="#faq">Вопросы</a>
+          </nav>
+
+          <div class="footer__nav">
+            <p class="micro">Сервисы</p>
+            <a href="https://eda.yandex.ru/restaurant/finch_coffee_xlhnb" target="_blank" rel="noopener">Доставка</a>
+            <a href="https://finch.moscow/#sertificat" target="_blank" rel="noopener">Сертификаты</a>
+            <a href="https://access.clientomer.ru/feedback/999300-1/" target="_blank" rel="noopener">Карта Finch</a>
+            <a href="mailto:hello@finch.moscow?subject=Мероприятие%20в%20Finch">Мероприятия</a>
+            <a href="https://finch.moscow/#franshiza" target="_blank" rel="noopener">Франшиза</a>
+          </div>
+
+          <div class="footer__nav footer__contact">
+            <p class="micro">Контакты</p>
+            <a href="tel:+79153177374">+7 (915) 317-73-74</a>
+            <a href="mailto:hello@finch.moscow">hello@finch.moscow</a>
+            <span>Москва, ул. Тимура Фрунзе, 36/5</span>
+            <span>Пн–пт 08:00–22:00 · сб–вс 09:00–22:00</span>
+            <a href="https://yandex.ru/maps/org/finch/81031185697/" target="_blank" rel="noopener">Открыть на карте <svg class="i"><use href="#i-arrow-up"/></svg></a>
+          </div>
+        </div>
+
+        <div class="footer__bottom">
+          <span>© <span id="year">2026</span> Finch · nearest food &amp; coffee</span>
+          <span>Концепт лендинга · фото Finch и Яндекс.Карт</span>
+          <a href="#top">Наверх <svg class="i"><use href="#i-arrow-up"/></svg></a>
+        </div>
+      </footer>
+    </div>
+  </main>
+
+  <!-- BOOKING DIALOG -->
+  <dialog class="booking" id="bookingDialog" aria-labelledby="bookingTitle">
+    <div class="booking__panel">
+      <button class="icon-btn booking__close" type="button" data-close-booking aria-label="Закрыть форму бронирования">
+        <svg class="i"><use href="#i-close"/></svg>
+      </button>
+      <p class="eyebrow"><span class="pulse"></span> Бронь стола · Хамовники</p>
+      <h2 id="bookingTitle">Забронировать <em>стол.</em></h2>
+      <p class="booking__lead">Оставьте детали — откроется WhatsApp с готовым сообщением. Команда подтвердит бронь в чате.</p>
+
+      <form class="booking__form" id="bookingForm">
+        <label class="field">
+          <span>Дата</span>
+          <input type="date" name="date" id="bookingDate" required>
+        </label>
+        <label class="field">
+          <span>Время</span>
+          <select name="time" required>
+            <option value="08:00">08:00</option>
+            <option value="09:00">09:00</option>
+            <option value="10:00" selected>10:00</option>
+            <option value="11:00">11:00</option>
+            <option value="12:00">12:00</option>
+            <option value="13:00">13:00</option>
+            <option value="14:00">14:00</option>
+            <option value="15:00">15:00</option>
+            <option value="16:00">16:00</option>
+            <option value="17:00">17:00</option>
+            <option value="18:00">18:00</option>
+            <option value="19:00">19:00</option>
+            <option value="20:00">20:00</option>
+            <option value="21:00">21:00</option>
+          </select>
+        </label>
+        <label class="field">
+          <span>Гостей</span>
+          <select name="guests" required>
+            <option value="1">1 гость</option>
+            <option value="2" selected>2 гостя</option>
+            <option value="3">3 гостя</option>
+            <option value="4">4 гостя</option>
+            <option value="5">5 гостей</option>
+            <option value="6">6 гостей</option>
+            <option value="7+">7 и больше</option>
+          </select>
+        </label>
+        <label class="field">
+          <span>Имя</span>
+          <input type="text" name="name" autocomplete="name" placeholder="Как вас зовут" required>
+        </label>
+        <label class="field field--full">
+          <span>Телефон</span>
+          <input type="tel" name="phone" autocomplete="tel" placeholder="+7 (___) ___-__-__" required>
+        </label>
+        <button class="btn btn--primary btn--block booking__submit" type="submit">
+          Отправить в WhatsApp
+          <svg class="i"><use href="#i-send"/></svg>
+        </button>
+      </form>
+      <p class="booking__note">Нажимая кнопку, вы соглашаетесь на обработку данных для брони. Веранда — только по факту. Или позвоните: <a href="tel:+79153177374">+7 (915) 317-73-74</a>.</p>
+    </div>
+  </dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite">
+    <span class="toast__icon"><svg class="i"><use href="#i-check"/></svg></span>
+    <span>Открываем WhatsApp с деталями брони…</span>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

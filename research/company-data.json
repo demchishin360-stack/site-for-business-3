@@ -1,0 +1,216 @@
+{
+  "brand": {
+    "name": "Finch",
+    "legalName": null,
+    "slogan": "Nearest food & coffee",
+    "secondarySlogan": "FRESH. FINE. FINCH",
+    "founded": 2020,
+    "nameStory": "Изначально хотели назваться «Bullfinch» (снегирь), но ещё до открытия в 2020 году сократили название до Finch — зяблик.",
+    "concept": "Городское кафе / кофейня / ресторан с завтраками весь день, авторской европейской кухней, спешелти-кофе, летней верандой и открытой кухней.",
+    "positioning": "Классная и вкусная еда в красивом месте, красивая посуда, приятные люди, кофе всех видов и стран, веранда и московские закаты.",
+    "website": "https://finch.moscow",
+    "websiteEn": "https://en.finch.moscow",
+    "email": ["hello@finchcoffee.ru", "hello@finch.moscow"],
+    "socials": {
+      "telegram": "https://t.me/finchcoffee2",
+      "telegramChannel": "https://t.me/FinchMoscow_bot",
+      "instagram": "https://www.instagram.com/finch.moscow/",
+      "whatsapp": "https://wa.me/79153177374"
+    },
+    "loyaltyProgram": "Карта Finch — накопление и оплата бонусами.",
+    "giftCertificates": {
+      "available": true,
+      "minAmount": 2000,
+      "step": 500,
+      "validity": "1 год с момента покупки",
+      "purchaseUrl": "https://finch.moscow/#sertificat"
+    },
+    "franchise": "Есть отдельное направление «франшизные дела» — https://finch.moscow/#franshiza",
+    "delivery": [
+      {
+        "location": "Хамовники",
+        "url": "https://eda.yandex.ru/restaurant/finch_coffee_xlhnb?utm_campaign=superapp_taxi_web&utm_medium=referral&utm_source=rst_shared_link"
+      },
+      {
+        "location": "Серпуховская",
+        "url": "https://eda.yandex.ru/restaurant/finch_jalre?utm_campaign=superapp_taxi_web&utm_medium=referral&utm_source=rst_shared_link"
+      },
+      {
+        "location": "Газетный",
+        "url": "https://eda.yandex.ru/r/finch_coffee_haify?placeSlug=finch_fwznk"
+      },
+      {
+        "location": "Трубная",
+        "url": "https://eda.yandex.ru/r/finch?placeSlug=finch_7xbgl"
+      }
+    ]
+  },
+  "mainLocation": {
+    "name": "Finch в Хамовниках",
+    "yandexOrgId": "81031185697",
+    "yandexChainId": "188651058790",
+    "yandexUrl": "https://yandex.ru/maps/org/finch/81031185697/",
+    "yandexCardUrl": "https://yandex.ru/maps/213/moscow/?ll=37.586180%2C55.736934&mode=poi&poi%5Bpoint%5D=37.584828%2C55.737321&poi%5Buri%5D=ymapsbm1%3A%2F%2Forg%3Foid%3D81031185697&z=18.32",
+    "address": {
+      "full": "Москва, улица Тимура Фрунзе, 36/5",
+      "short": "ул. Тимура Фрунзе, 36/5, Москва",
+      "postalCode": "119021",
+      "country": "Россия",
+      "city": "Москва",
+      "district": "Хамовники"
+    },
+    "coordinates": {
+      "longitude": 37.58483,
+      "latitude": 55.737319
+    },
+    "entrance": {
+      "longitude": 37.58484412,
+      "latitude": 55.73731008,
+      "azimuth": 138.70462415015658
+    },
+    "phone": "+7 (915) 317-73-74",
+    "phoneRaw": "+79153177374",
+    "hours": {
+      "monday": "08:00–22:00",
+      "tuesday": "08:00–22:00",
+      "wednesday": "08:00–22:00",
+      "thursday": "08:00–22:00",
+      "friday": "08:00–22:00",
+      "saturday": "09:00–22:00",
+      "sunday": "09:00–22:00",
+      "note": "Завтраки подаются весь день, до позднего вечера."
+    },
+    "categories": ["Кафе", "Кофейня", "Ресторан"],
+    "cuisine": ["Европейская", "Фьюжн", "Русская", "Авторская", "Смешанная"],
+    "averageBill": "1000–1500 ₽",
+    "yandexPriceLabel": "от 1000 ₽",
+    "rating": {
+      "value": 5.0,
+      "ratingsCount": 1818,
+      "reviewsCount": 804,
+      "award": "Хорошее место 2026",
+      "aspects": [
+        { "name": "Еда", "positivePercent": 79, "reviews": 621 },
+        { "name": "Персонал", "positivePercent": 72, "reviews": 430 },
+        { "name": "Атмосфера", "positivePercent": 95, "reviews": 327 },
+        { "name": "Напитки", "positivePercent": 67, "reviews": 265 },
+        { "name": "Завтраки", "positivePercent": 74, "reviews": 226 },
+        { "name": "Кофе", "positivePercent": 70, "reviews": 180 },
+        { "name": "Время ожидания", "positivePercent": 41, "reviews": 145 },
+        { "name": "Интерьер", "positivePercent": 98, "reviews": 131 },
+        { "name": "Десерты", "positivePercent": 76, "reviews": 120 },
+        { "name": "Веранда", "positivePercent": 89, "reviews": 98 },
+        { "name": "Столы", "positivePercent": 38, "reviews": 89, "negative": true },
+        { "name": "Помещение", "positivePercent": 53, "reviews": 47 },
+        { "name": "Мясо", "positivePercent": 33, "reviews": 37, "negative": true },
+        { "name": "Расположение", "positivePercent": 100, "reviews": 33 },
+        { "name": "Паста", "positivePercent": 41, "reviews": 32 },
+        { "name": "Чистота", "positivePercent": 61, "reviews": 31 },
+        { "name": "Выпечка", "positivePercent": 63, "reviews": 30 },
+        { "name": "Красивая подача блюд", "positivePercent": 96, "reviews": 28 },
+        { "name": "Алкоголь", "positivePercent": 73, "reviews": 28 },
+        { "name": "Чай", "positivePercent": 52, "reviews": 25 },
+        { "name": "Супы", "positivePercent": 58, "reviews": 22 },
+        { "name": "Рыба", "positivePercent": 65, "reviews": 21 },
+        { "name": "Сэндвичи", "positivePercent": 33, "reviews": 18, "negative": true },
+        { "name": "Хлеб", "positivePercent": 42, "reviews": 15 },
+        { "name": "Стейки", "positivePercent": 43, "reviews": 15 },
+        { "name": "Итальянская кухня", "positivePercent": 30, "reviews": 14, "negative": true },
+        { "name": "Круассаны", "positivePercent": 33, "reviews": 13, "negative": true },
+        { "name": "Морепродукты", "positivePercent": 40, "reviews": 12 }
+      ]
+    },
+    "shortDescription": "Кафе Finch — это место, где вы можете насладиться вкусными завтраками, такими как фирменный завтрак с драниками и лососем, а также другими блюдами, включая стейк с омлетом и салат с ростбифом.",
+    "features": {
+      "important": [
+        "Цены выше среднего",
+        "Доставка еды (Яндекс.Еда)",
+        "Средний счёт 1000–1500 ₽",
+        "Кофе с собой",
+        "Еда навынос",
+        "Можно с собакой"
+      ],
+      "general": [
+        "Подарочный сертификат",
+        "Безналичные чаевые: SberTips, нетмонет, Яндекс.Чаевые",
+        "Оплата наличными, картой, QR-кодом",
+        "Wi-Fi",
+        "Туалет",
+        "Предзаказ онлайн",
+        "Предварительная запись",
+        "Бронирование через Алису",
+        "Доставка через Яндекс.Еду"
+      ],
+      "atmosphere": [
+        "Летняя веранда",
+        "Открытая кухня",
+        "Приглушённый свет",
+        "Музыка: chillout",
+        "Можно с ноутбуком",
+        "Можно с животными (со всеми)"
+      ],
+      "food": [
+        "Завтраки весь день",
+        "Бранчи",
+        "Сезонное меню",
+        "Постное меню",
+        "Меню на английском",
+        "Кофейня с завтраками",
+        "Кухня: европейская, фьюжн, русская, авторская, смешанная"
+      ],
+      "accessibility": [
+        "Доступно на инвалидной коляске",
+        "Доступный вход",
+        "Доступное помещение"
+      ],
+      "capacity": "До 12 столов в зале; мероприятия до 60 человек",
+      "payment": ["Наличные", "Банковская карта", "QR-код"]
+    },
+    "nearestMetro": [
+      { "name": "Парк культуры", "distance": "710 м", "lineColor": "#f23d30" },
+      { "name": "Парк культуры", "distance": "730 м", "lineColor": "#805139" },
+      { "name": "Смоленская", "distance": "1,4 км", "lineColor": "#0070bf" }
+    ],
+    "nearestStops": [
+      { "name": "Зубовская площадь", "distance": "106 м" },
+      { "name": "Смоленский бульвар", "distance": "340 м" },
+      { "name": "Пречистенка", "distance": "380 м" },
+      { "name": "1-й Неопалимовский переулок", "distance": "440 м" },
+      { "name": "Стадион Буревестник", "distance": "640 м" }
+    ],
+    "photosCount": 509,
+    "panorama": {
+      "id": "1297944223_673398749_23_1721720451",
+      "previewUrl": "https://static-pano.maps.yandex.ru/v1/?panoid=1297944223_673398749_23_1721720451&size=500%2C240&azimuth=-53.2&tilt=10&api_key=maps&signature=OlNknrRWLMa7JibbH4iID76s9SiYWOflv_MRr_YlVXU="
+    },
+    "events": {
+      "privateEvents": true,
+      "maxGuests": 60,
+      "types": ["Дни рождения", "Корпоративы", "Бизнес-завтраки", "Съёмки"],
+      "note": "Свадьбы не проводят. Бронь стола — любой стол, кроме веранды (веранда только по факту)."
+    },
+    "parking": {
+      "freeOwn": false,
+      "note": "Своей бесплатной парковки нет. Рядом городская: ул. Тимура Фрунзе — 450 ₽/час, ул. Россолимо — 380 ₽/час, ул. Льва Толстого — 450 ₽/час."
+    }
+  },
+  "chain": {
+    "name": "Finch",
+    "yandexChainPage": "https://yandex.ru/maps/213/moscow/chain/finch/188651058790/",
+    "yandexRating": 4.9,
+    "yandexRatingsCount": 416,
+    "quantityInCity": 4,
+    "addressesOnSite": 6,
+    "note": "В карточке сети на Яндекс.Картах отображается 5 точек, на сайте — 6 адресов (включая Серпуховскую). Серпуховская не привязана к сети на Картах."
+  },
+  "sources": [
+    "https://yandex.ru/maps/org/finch/81031185697/",
+    "https://yandex.ru/maps/213/moscow/chain/finch/188651058790/",
+    "https://yandex.ru/maps/org/finch/81031185697/menu/",
+    "https://yandex.ru/maps/org/finch/81031185697/reviews/",
+    "https://yandex.ru/maps/org/finch/81031185697/gallery/",
+    "https://yandex.ru/maps/org/finch/81031185697/?tab=posts",
+    "https://finch.moscow/"
+  ],
+  "collectedAt": "2026-12-05"
+}
